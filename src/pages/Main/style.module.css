@@ -1,0 +1,10 @@
+﻿.main{
+  display: flex;
+  flex-direction: column;
+  gap:16px;
+  width: 100%;
+  min-height: 100vh;
+  padding: 10px;
+  background: #f3eded;
+  align-items: center;
+}
